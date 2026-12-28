@@ -1,0 +1,10 @@
+import SwiftUI
+
+@main
+struct NoomicloneModeApp: App {
+    var body: some Scene {
+        WindowGroup {
+            ContentView()
+        }
+    }
+}
